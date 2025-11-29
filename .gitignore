@@ -1,0 +1,7 @@
+/.venv
+/activate.bat - Shortcut.lnk
+/config.json
+/test
+/weight
+/yolov5s.pt
+/__pycache__

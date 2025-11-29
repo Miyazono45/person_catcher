@@ -1,0 +1,17 @@
+{
+  "widthFrame": 1280,
+  "heightFrame": 720,
+  "limitLine": [600, 0, 600, 720],
+  "thresholdLimit": 20,
+  "maxPerson": 1,
+  "isWebcam": false,
+  "webcamNumber": 0,
+  "capture": "./test/test_2.mp4",
+  "mask": "./mask/mask_2.jpg",
+  "model": "./weight/yolov5su.pt",
+  "nms_iou_threshold": 0.5,
+  "nms_threshold": 0.5,
+  "limitDirectionArr": 10,
+  "mqttClientID": "aw_ESPConnectToLaptop_personCatcher",
+  "mqttTopic": "ThisIP"
+}

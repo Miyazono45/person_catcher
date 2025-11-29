@@ -1,0 +1,6 @@
+https://archive.org/details/vs_Community
+https://developer.nvidia.com/cuda-11-5-0-download-archive?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local
+
+pip install torch==1.13.1+cu116 torchvision==0.14.1+cu116 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu116
+
+https://www.python.org/downloads/windows/

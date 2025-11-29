@@ -1,0 +1,6 @@
+find new person dataset
+split it on 350 and 600
+training with epoch 500 1000 1500
+
+
+for the detection, use vertical line
